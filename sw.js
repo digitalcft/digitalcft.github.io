@@ -1,4 +1,4 @@
-const CACHE_NAME = 'kath-cft-v295';
+const CACHE_NAME = 'kath-cft-v296';
 const ASSETS = [
   './',
   './index.html',
